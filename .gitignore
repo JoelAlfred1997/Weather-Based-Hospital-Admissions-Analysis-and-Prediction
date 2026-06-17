@@ -1,0 +1,56 @@
+# ---- Data (never commit real or partner data) ----
+data/raw/
+data/processed/
+data/**/*.csv
+data/**/*.xls
+data/**/*.xlsx
+*.parquet
+*.db
+*.sqlite
+
+# Allow only the synthetic schema sample + docs
+!data/sample_schema.csv
+!data/README.md
+
+# ---- Models & generated outputs ----
+outputs/*
+!outputs/README.md
+models/
+*.pkl
+*.joblib
+*.h5
+
+# ---- Notebooks ----
+.ipynb_checkpoints/
+
+# ---- Office / macro artefacts ----
+*.xlsm
+*.pptx
+~$*
+
+# ---- Original thesis documents (keep private) ----
+thesis/
+*.docx
+*.pdf
+
+# ---- Environment & secrets ----
+.env
+.env.*
+*.key
+*.pem
+credentials*
+config_local.*
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Personal / internal (keep local, do not publish) ----
+INTERVIEW_PROJECT_EXPLANATION.md
+reports/thesis_code_comparison.md
+reports/github_safety_audit.md
